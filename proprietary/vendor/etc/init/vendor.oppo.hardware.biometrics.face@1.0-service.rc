@@ -1,0 +1,7 @@
+#DISABLED_CPH1920# service face_hal /vendor/bin/hw/vendor.oppo.hardware.biometrics.face@1.0-service
+#DISABLED_CPH1920#     # "class hal" causes a race condition on some devices due to files created
+#DISABLED_CPH1920#     # in /data. As a workaround, postpone startup until later in boot once
+#DISABLED_CPH1920#     # /data is mounted.
+#DISABLED_CPH1920#     class late_start
+#DISABLED_CPH1920#     user system
+#DISABLED_CPH1920#     group system input

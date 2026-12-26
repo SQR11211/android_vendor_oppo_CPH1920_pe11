@@ -1,0 +1,21 @@
+#DISABLED_CPH1920# ##/*************************************************************
+#DISABLED_CPH1920# ## ** File: - vendor.oppo.hardware.biometrics.fingerprintpay@1.0-service.rc
+#DISABLED_CPH1920# ## ** VENDOR_EDIT
+#DISABLED_CPH1920# ## ** Copyright (C), 2016-2020, OPPO Mobile Comm Corp., Ltd 
+#DISABLED_CPH1920# ## ** 
+#DISABLED_CPH1920# ## ** Description : 1.0
+#DISABLED_CPH1920# ## **           This is a common file 
+#DISABLED_CPH1920# ## ** 
+#DISABLED_CPH1920# ## ** Version: 1.0
+#DISABLED_CPH1920# ## ** Date created: 11:00, 2017/12/28
+#DISABLED_CPH1920# ## ** Author: Ping.Liu@PSW.BSP.Fingerprint.Basic
+#DISABLED_CPH1920# ## ** 
+#DISABLED_CPH1920# ## ** ------------------ Revision History: ---------------------
+#DISABLED_CPH1920# ## **      <author>        <date>                    <desc>
+#DISABLED_CPH1920# ## **      Ping.Liu        11:00, 2017/12/28      modify for access of sdcard
+#DISABLED_CPH1920# ## *************************************************************/
+#DISABLED_CPH1920# 
+#DISABLED_CPH1920# service fpay_hal /vendor/bin/hw/vendor.oppo.hardware.biometrics.fingerprintpay@1.0-service
+#DISABLED_CPH1920#     class late_start
+#DISABLED_CPH1920#     user system
+#DISABLED_CPH1920#     group system input sdcard_rw sdcard_r

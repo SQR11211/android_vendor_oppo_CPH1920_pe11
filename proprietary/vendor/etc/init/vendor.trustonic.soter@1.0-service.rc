@@ -1,0 +1,4 @@
+#DISABLED_CPH1920# service soter_hal /vendor/bin/hw/vendor.trustonic.soter@1.0-service
+#DISABLED_CPH1920#     class late_start
+#DISABLED_CPH1920#     user system
+#DISABLED_CPH1920#     group system
