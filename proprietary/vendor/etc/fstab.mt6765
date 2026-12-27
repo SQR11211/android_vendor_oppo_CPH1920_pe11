@@ -5,6 +5,8 @@
 # 1 "<command-line>" 2
 # 1 "vendor/mediatek/proprietary/hardware/fstab/mt6765/fstab.in"
 # 125 "vendor/mediatek/proprietary/hardware/fstab/mt6765/fstab.in"
+# CPH1920 RAM-only swap
+/dev/block/zram0 none swap defaults zramsize=805306368
 /dev/block/platform/bootdevice/by-name/system /system ext4 ro wait,recoveryonly
 
 /dev/block/platform/bootdevice/by-name/vendor /vendor ext4 ro wait,recoveryonly
